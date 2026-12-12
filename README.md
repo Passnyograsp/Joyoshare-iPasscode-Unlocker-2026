@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Joyoshare iPasscode Unlocker** for Windows.
-
-<p align="center">
-  <a href="https://joyoshare-ipasscode.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Joyoshare%20iPasscode%20Unlocker-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Joyoshare iPasscode Unlocker">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Joyoshare iPasscode Unlocker** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[joyoshare-ipasscode.nexustool.fun](https://joyoshare-ipasscode.nexustool.fun/)** |
-| **Full URL** | `https://joyoshare-ipasscode.nexustool.fun/` |
+| **Direct link** | **[Download](https://lwukrlpniyn.praldexon.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — joyoshare-ipasscode.nexustool.fun](https://joyoshare-ipasscode.nexustool.fun/)** (link above)
+1. Open **[Install](https://lwukrlpniyn.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://joyoshare-ipasscode.nexustool.fun/"><strong>⬇ Download Joyoshare iPasscode Unlocker now</strong></a></p>
-
----
 
 ## About
 
